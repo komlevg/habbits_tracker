@@ -1,0 +1,19 @@
+# Секретные файлы и переменные окружения
+.env
+.env.local
+config/secrets.yml
+credentials.json
+
+# SSH-ключи
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Файлы баз данных
+database.yml
+db.sqlite3
+
+# Специфичные для проекта секретные файлы
+api_keys.txt
+secrets/
