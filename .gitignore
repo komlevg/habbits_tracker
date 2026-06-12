@@ -3,6 +3,7 @@
 .env.local
 config/secrets.yml
 credentials.json
+.idea
 
 # SSH-ключи
 *.pem
